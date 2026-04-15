@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon Portfolio</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#050708] text-white font-sans scroll-smooth">
+
+  <!-- NAVBAR -->
+  <header class="bg-slate-950/95 border-b border-slate-800 fixed w-full top-0 z-50 backdrop-blur-sm">
+    <nav class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-4 p-4">
+      <a href="#home" class="text-xl font-extrabold tracking-tight text-green-400">AKD<span class="text-white">-Portfolio</span></a>
+      <ul class="flex flex-wrap items-center gap-5 text-sm font-semibold text-slate-300">
+        <li><a href="#home" class="transition hover:text-green-400">Accueil</a></li>
+        <li><a href="#about" class="transition hover:text-green-400">À propos</a></li>
+        <li><a href="#formation" class="transition hover:text-green-400">Formation</a></li>
+        <li><a href="#experience" class="transition hover:text-green-400">Expérience</a></li>
+        <li><a href="#skills" class="transition hover:text-green-400">Compétences</a></li>
+        <li><a href="#projects" class="transition hover:text-green-400">Projets</a></li>
+        <li><a href="#contact" class="transition hover:text-green-400">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="min-h-screen pt-28">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col-reverse gap-12 lg:flex-row lg:items-center">
+      <div class="w-full lg:w-1/2 text-center lg:text-left">
+        <span class="inline-flex items-center gap-3 rounded-full border border-green-400/30 bg-green-400/10 px-4 py-2 text-sm text-green-300 mb-6 lg:justify-start">
+          <span class="h-2 w-2 rounded-full bg-green-400 animate-pulse"></span>
+          Développeur web créatif & orienté performance
+        </span>
+        <h1 class="text-5xl md:text-6xl font-bold leading-tight text-white">
+          Bonjour, je suis <span class="text-green-400">Abdoul Kader Diomandé</span>
+        </h1>
+        <p class="mt-6 max-w-xl text-slate-300 leading-8">
+          Je conçois des sites modernes, accessibles et rapides. Mon travail associe design soigné,
+          code propre et expérience utilisateur fluide sur tous les appareils.
+        </p>
+        <div class="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:items-center lg:justify-start">
+          <a href="#projects" class="inline-flex items-center justify-center rounded-full bg-green-500 px-8 py-3 font-semibold text-slate-950 shadow-lg shadow-green-500/20 transition hover:bg-green-400">
+            Voir mes projets
+          </a>
+          <a href="#contact" class="inline-flex items-center justify-center rounded-full border border-green-500/40 px-8 py-3 text-green-300 transition hover:bg-slate-900">
+            Me contacter
+          </a>
+        </div>
+      </div>
+      <div class="w-full lg:w-1/2 flex justify-center">
+        <div class="relative max-w-md">
+          <div class="absolute -inset-4 rounded-[36px] bg-gradient-to-br from-green-500/15 to-transparent blur-2xl"></div>
+          <img src="img/moi.png" alt="Portrait Abdoul Kader Diomandé" class="relative rounded-[36px] border border-white/10 shadow-2xl object-cover w-full h-full" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-20 px-4 bg-slate-950/80">
+    <div class="max-w-6xl mx-auto grid gap-10 lg:grid-cols-[1.3fr_0.9fr] items-center">
+      <div>
+        <p class="text-sm uppercase tracking-[0.35em] text-green-400 mb-4">Qui je suis</p>
+        <h2 class="text-4xl font-bold text-white mb-6">À propos de moi</h2>
+        <p class="text-slate-300 leading-8 mb-6">
+          Passionné par le développement web, je transforme des idées en interfaces claires,
+          modernes et performantes. J’aime travailler sur des projets concrets qui apportent de la valeur
+          aux utilisateurs et qui restent simples à maintenir.
+        </p>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div class="bg-slate-900 p-6 rounded-[32px] border border-slate-800">
+            <h3 class="text-xl font-semibold text-white mb-2">Ma vision</h3>
+            <p class="text-slate-400">Créer des expériences digitales accessibles, rapides et esthétiques.</p>
+          </div>
+          <div class="bg-slate-900 p-6 rounded-[32px] border border-slate-800">
+            <h3 class="text-xl font-semibold text-white mb-2">Mon approche</h3>
+            <p class="text-slate-400">Allier code propre, design réfléchi et apprentissage continu.</p>
+          </div>
+        </div>
+      </div>
+      <div class="space-y-6">
+        <div class="rounded-[32px] bg-gradient-to-br from-green-500/10 to-transparent p-8 border border-green-500/20">
+          <h3 class="text-2xl font-bold text-white mb-4">Ce que je fais aujourd’hui</h3>
+          <p class="text-slate-300 leading-8">
+            Je consolide mes compétences front-end avec HTML, CSS, JavaScript et Tailwind,
+            tout en explorant le back-end pour créer des projets complets et responsive.
+          </p>
+        </div>
+        <div class="grid grid-cols-2 gap-4">
+          <div class="bg-slate-900 p-6 rounded-[32px] text-center border border-slate-800">
+            <span class="text-3xl font-bold text-green-400">2+</span>
+            <p class="text-slate-400 mt-2">Projets réalisés</p>
+          </div>
+          <div class="bg-slate-900 p-6 rounded-[32px] text-center border border-slate-800">
+            <span class="text-3xl font-bold text-green-400">100%</span>
+            <p class="text-slate-400 mt-2">Motivation</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMATION -->
+  <section id="formation" class="bg-[#071014] py-20 px-4">
+    <div class="max-w-6xl mx-auto">
+      <div class="mb-10">
+        <p class="text-sm uppercase tracking-[0.35em] text-green-400 mb-4">Parcours</p>
+        <h2 class="text-4xl font-bold text-white">Formation</h2>
+      </div>
+      <div class="grid gap-6 lg:grid-cols-2">
+        <article class="rounded-[32px] border border-slate-800 bg-slate-950 p-8 shadow-2xl shadow-green-500/5">
+          <div class="flex items-center justify-between mb-4">
+            <span class="inline-flex items-center rounded-full bg-green-500/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.25em] text-green-300">2024</span>
+            <span class="text-sm text-slate-500">En cours</span>
+          </div>
+          <h3 class="text-2xl font-semibold text-white mb-3">Développeur Web</h3>
+          <p class="text-slate-400 leading-7">
+            Formation complète en développement front-end et responsive. Focus sur HTML, CSS, JavaScript,
+            Tailwind et bonnes pratiques UX/UI.
+          </p>
+        </article>
+        <article class="rounded-[32px] border border-slate-800 bg-slate-950 p-8 shadow-2xl shadow-green-500/5">
+          <div class="flex items-center justify-between mb-4">
+            <span class="inline-flex items-center rounded-full bg-green-500/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.25em] text-green-300">2023</span>
+            <span class="text-sm text-slate-500">Certifié</span>
+          </div>
+          <h3 class="text-2xl font-semibold text-white mb-3">Atelier Web & Design</h3>
+          <p class="text-slate-400 leading-7">
+            Approfondissement des techniques modernes de création de sites, responsive design et optimisation
+            pour une expérience utilisateur soignée.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="py-20 px-4 bg-slate-950/80">
+    <div class="max-w-6xl mx-auto">
+      <div class="mb-10">
+        <p class="text-sm uppercase tracking-[0.35em] text-green-400 mb-4">Expérience</p>
+        <h2 class="text-4xl font-bold text-white">Projets et missions</h2>
+      </div>
+      <div class="space-y-6">
+        <article class="rounded-[32px] border border-slate-800 bg-slate-900 p-8 shadow-lg shadow-black/20">
+          <div class="flex items-center gap-4 mb-4">
+            <span class="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-green-500/15 text-green-300">💻</span>
+            <div>
+              <h3 class="text-2xl font-semibold text-white">Application de gestion de tâches</h3>
+              <p class="text-sm text-slate-500">Projet personnel / Front-end</p>
+            </div>
+          </div>
+          <p class="text-slate-400 leading-7">
+            Conception d’un tableau de bord interactif avec filtres, animations et expérience responsive.
+            Le projet met en avant la gestion d’état, l’ergonomie et une interface claire.
+          </p>
+        </article>
+        <article class="rounded-[32px] border border-slate-800 bg-slate-900 p-8 shadow-lg shadow-black/20">
+          <div class="flex items-center gap-4 mb-4">
+            <span class="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-green-500/15 text-green-300">🛠️</span>
+            <div>
+              <h3 class="text-2xl font-semibold text-white">Site e-commerce bio</h3>
+              <p class="text-sm text-slate-500">Projet de stage / UI & performance</p>
+            </div>
+          </div>
+          <p class="text-slate-400 leading-7">
+            Réalisation d’une vitrine produit avec navigation fluide, visuels attractifs et optimisation
+            mobile. Travail sur la conversion et la lisibilité du contenu.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="bg-[#071014] py-20 px-4">
+    <div class="max-w-6xl mx-auto">
+      <div class="mb-10">
+        <p class="text-sm uppercase tracking-[0.35em] text-green-400 mb-4">Compétences</p>
+        <h2 class="text-4xl font-bold text-white">Ma boîte à outils</h2>
+      </div>
+      <div class="grid gap-6 md:grid-cols-2">
+        <div class="space-y-5 rounded-[32px] border border-slate-800 bg-slate-950 p-8 shadow-2xl shadow-green-500/5">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-white font-semibold">HTML & CSS</span>
+              <span class="text-sm text-slate-400">95%</span>
+            </div>
+            <div class="h-3 rounded-full bg-slate-800 overflow-hidden">
+              <div class="h-full w-[95%] rounded-full bg-green-400"></div>
+            </div>
+          </div>
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-white font-semibold">Tailwind</span>
+              <span class="text-sm text-slate-400">80%</span>
+            </div>
+            <div class="h-3 rounded-full bg-slate-800 overflow-hidden">
+              <div class="h-full w-[80%] rounded-full bg-green-400"></div>
+            </div>
+          </div>
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-white font-semibold">JavaScript</span>
+              <span class="text-sm text-slate-400">70%</span>
+            </div>
+            <div class="h-3 rounded-full bg-slate-800 overflow-hidden">
+              <div class="h-full w-[70%] rounded-full bg-green-400"></div>
+            </div>
+          </div>
+        </div>
+        <div class="space-y-5 rounded-[32px] border border-slate-800 bg-slate-950 p-8 shadow-2xl shadow-green-500/5">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-white font-semibold">Python</span>
+              <span class="text-sm text-slate-400">75%</span>
+            </div>
+            <div class="h-3 rounded-full bg-slate-800 overflow-hidden">
+              <div class="h-full w-[75%] rounded-full bg-green-400"></div>
+            </div>
+          </div>
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-white font-semibold">Git & GitHub</span>
+              <span class="text-sm text-slate-400">85%</span>
+            </div>
+            <div class="h-3 rounded-full bg-slate-800 overflow-hidden">
+              <div class="h-full w-[85%] rounded-full bg-green-400"></div>
+            </div>
+          </div>
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-white font-semibold">Langage C</span>
+              <span class="text-sm text-slate-400">60%</span>
+            </div>
+            <div class="h-3 rounded-full bg-slate-800 overflow-hidden">
+              <div class="h-full w-[60%] rounded-full bg-green-400"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="py-20 px-4 bg-slate-950/80">
+    <div class="max-w-6xl mx-auto">
+      <div class="mb-10">
+        <p class="text-sm uppercase tracking-[0.35em] text-green-400 mb-4">Réalisations</p>
+        <h2 class="text-4xl font-bold text-white">Projets</h2>
+      </div>
+      <div class="grid gap-6 md:grid-cols-2">
+        <article class="group overflow-hidden rounded-[32px] border border-slate-800 bg-slate-900 p-6 shadow-2xl shadow-black/20 transition duration-300 hover:-translate-y-1 hover:border-green-400">
+          <h3 class="text-2xl font-semibold text-white mb-3">Application de gestion de tâches</h3>
+          <p class="text-slate-400 mb-4">Tableau de bord interactif, filtres dynamiques et interface mobile-first.</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs uppercase tracking-[0.2em] text-slate-300">JavaScript</span>
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs uppercase tracking-[0.2em] text-slate-300">HTML</span>
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs uppercase tracking-[0.2em] text-slate-300">CSS</span>
+          </div>
+        </article>
+        <article class="group overflow-hidden rounded-[32px] border border-slate-800 bg-slate-900 p-6 shadow-2xl shadow-black/20 transition duration-300 hover:-translate-y-1 hover:border-green-400">
+          <h3 class="text-2xl font-semibold text-white mb-3">Site e-commerce bio</h3>
+          <p class="text-slate-400 mb-4">Vitrine produit moderne avec navigation fluide et visuels attractifs.</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs uppercase tracking-[0.2em] text-slate-300">Tailwind</span>
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs uppercase tracking-[0.2em] text-slate-300">Responsive</span>
+            <span class="rounded-full bg-slate-800 px-3 py-1 text-xs uppercase tracking-[0.2em] text-slate-300">UX</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="bg-[#071014] py-20 px-4">
+    <div class="max-w-6xl mx-auto grid gap-10 lg:grid-cols-[0.9fr_1.1fr] items-center">
+      <div class="space-y-6">
+        <p class="text-sm uppercase tracking-[0.35em] text-green-400">Restons en contact</p>
+        <h2 class="text-4xl font-bold text-white">Contact</h2>
+        <p class="text-slate-300 leading-8">
+          Besoin d’un site web moderne, d’une application ou simplement d’un échange autour d’un projet ?
+          Écris-moi et je reviens vers toi rapidement.
+        </p>
+        <div class="space-y-4 rounded-[32px] border border-slate-800 bg-slate-950 p-6 shadow-lg shadow-black/20">
+          <div>
+            <p class="text-sm uppercase tracking-[0.25em] text-slate-500">Email</p>
+            <p class="text-slate-200">abdoulkaderdiomande321@gmail.com</p>
+          </div>
+          <div>
+            <p class="text-sm uppercase tracking-[0.25em] text-slate-500">Localisation</p>
+            <p class="text-slate-200">Dakar, Sénégal</p>
+          </div>
+        </div>
+      </div>
+      <form class="space-y-4 rounded-[32px] border border-slate-800 bg-slate-950 p-8 shadow-2xl shadow-black/20">
+        <div>
+          <label class="text-sm font-medium text-slate-300" for="name">Nom</label>
+          <input id="name" type="text" placeholder="Ton nom" class="mt-3 w-full rounded-3xl border border-slate-800 bg-slate-900 p-4 text-white outline-none transition focus:border-green-400" />
+        </div>
+        <div>
+          <label class="text-sm font-medium text-slate-300" for="email">Email</label>
+          <input id="email" type="email" placeholder="Ton email" class="mt-3 w-full rounded-3xl border border-slate-800 bg-slate-900 p-4 text-white outline-none transition focus:border-green-400" />
+        </div>
+        <div>
+          <label class="text-sm font-medium text-slate-300" for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Ton message" class="mt-3 w-full rounded-3xl border border-slate-800 bg-slate-900 p-4 text-white outline-none transition focus:border-green-400"></textarea>
+        </div>
+        <button class="w-full rounded-full bg-green-500 px-6 py-4 text-sm font-semibold text-slate-950 transition hover:bg-green-400">
+          Envoyer le message
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-950 border-t border-slate-800 py-8">
+    <div class="max-w-6xl mx-auto flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+      <p class="text-slate-500">© 2026 Abdoul Kader Diomandé.</p>
+      <div class="flex flex-wrap items-center justify-center gap-4 text-sm text-slate-300">
+        <a href="#" class="transition hover:text-green-400">GitHub</a>
+        <a href="#" class="transition hover:text-green-400">LinkedIn</a>
+        <a href="#" class="transition hover:text-green-400">Email</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    color: aliceblue;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    padding: 26px;
+    justify-content: space-between;
+    
+}
+
+nav a {
+    text-decoration: none;
+    color: aliceblue;
+    margin-left: 20px; 
+    justify-content:space-between ;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+.sectionAbout {
+    display: flex;
+    justify-content: space-between;
+    padding: 7px;
+    margin: 50px;
+}
+
+.sectionAbout img {
+    height: 30em;
+    width: 27em;
+    border-radius: 20px;
+}
+
+.sectionAbout h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.sectionAbout p {
+    font-size: 1.2em;
+    line-height: 1.5;
+}
+
+.competences {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.competences h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.listCompetences {
+  display: flex;
+  flex-direction: row; 
+  gap: 10em; 
+ 
+}
+
+.liste ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.liste li {
+  margin-bottom: 10px;
+  font-size: 1.2em;
+}
+
+.liste h2{
+    font-size: 2em;
+    margin-bottom: 10px;
+}
